@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WON - Bank Woori Saudara</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #e0f0ff;
+            padding: 20px;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .menu-icon {
+            font-size: 24px;
+            color: #003366;
+        }
+
+        .country-select {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #003366;
+            font-weight: bold;
+        }
+
+        .flag {
+            width: 24px;
+            height: 16px;
+            background: linear-gradient(to bottom, #ff0000 50%, #ffffff 50%);
+            border: 1px solid #ccc;
+        }
+
+        .support-icon {
+            font-size: 24px;
+            color: #003366;
+        }
+
+        .logo-section {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .logo-img {
+            width: 100px;
+            height: auto;
+        }
+
+        .logo-text {
+            font-size: 48px;
+            font-weight: bold;
+            color: #003366;
+            margin-top: 10px;
+        }
+
+        .bank-name {
+            font-size: 18px;
+            color: #003366;
+            margin-top: 5px;
+        }
+
+        .notification-box {
+            background-color: #ffffff;
+            padding: 30px 20px;
+            border-radius: 16px;
+            text-align: center;
+            font-size: 22px;
+            color: #000000;
+            margin-bottom: 30px;
+            line-height: 1.5;
+        }
+
+        .features {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 30px;
+        }
+
+        .feature-item {
+            text-align: center;
+        }
+
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background-color: #ffffff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            color: #003366;
+            font-size: 24px;
+        }
+
+        .feature-text {
+            font-size: 12px;
+            color: #003366;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 15px;
+            background-color: #0066cc;
+            color: #ffffff;
+            border: none;
+            border-radius: 4px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .login-btn:hover {
+            background-color: #0052a3;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="menu-icon">☰</div>
+        <div class="country-select">
+            <div class="flag"></div>
+            <span>IDN</span>
+            <span>▼</span>
+        </div>
+        <div class="support-icon">🎧</div>
+    </div>
+
+    <div class="logo-section">
+        <img src="logo.png" alt="Logo WON" class="logo-img">
+        <div class="logo-text">WON</div>
+        <div class="bank-name">BANK WOORI SAUDARA</div>
+    </div>
+
+    <div class="notification-box">
+        Silakan Tunggu 30<br>menit. Jangan keluar<br>dari halaman ini
+    </div>
+
+    <div class="features">
+        <div class="feature-item">
+            <div class="feature-icon">⇄</div>
+            <div class="feature-text">Transfer BI-Fast</div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">📱</div>
+            <div class="feature-text">Scan QRIS</div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">➕</div>
+            <div class="feature-text">Top Up</div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">📄</div>
+            <div class="feature-text">Transaksi Tanpa Ka...</div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">🔒</div>
+            <div class="feature-text">Soft Token</div>
+        </div>
+    </div>
+
+    <button class="login-btn">
+        <span>♨️</span> Masuk
+    </button>
+</body>
+</html>
